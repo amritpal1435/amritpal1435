@@ -17,7 +17,7 @@
 ![Profile views](https://komarev.com/ghpvc/?username=amritpal1435&color=0891b2&style=flat-square&label=PROFILE+VIEWS)
 ![Location](https://img.shields.io/badge/Location-Gurugram%2C_India-475569?style=flat-square)
 
-[**Projects**](#portfolio-projects) • [**Architecture**](#architectural-pillars) • [**Toolchain**](#toolchain--tech-stack) • [**Certifications**](#certifications) • [**GitHub stats**](#github-activity--statistics)
+[**Projects**](#portfolio-projects) • [**Architecture**](#architectural-pillars) • [**HLD**](#high-level-design-hld--learning-resources) • [**Toolchain**](#toolchain--tech-stack) • [**Certifications**](#certifications) • [**GitHub stats**](#github-activity--statistics)
 
 </div>
 
@@ -98,6 +98,48 @@ Senior Consultant – Cloud, DevOps & IT Infrastructure at **capSpire India LLP*
     </td>
   </tr>
 </table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:0A1120&height=3" width="100%" alt="" />
+
+## High-Level Design (HLD) & learning resources
+
+The following high-level designs consolidate the architecture blueprints on this profile into an enterprise cloud design portfolio. These are illustrative, independent reference designs, not a record of deployed employer infrastructure.
+
+| HLD | Design scope |
+| :--- | :--- |
+| [Azure Landing Zone](#1-azure-landing-zone--network-architecture) | Subscription organization, hub-and-spoke connectivity, network security and governance |
+| [Terraform & CI/CD](#2-terraform-infrastructure--cicd-automation) | Git-based delivery, infrastructure validation, remote state and environment promotion |
+| [Identity & Security](#3-identity-cloud-security--endpoint-compliance) | Entra ID, Conditional Access, RBAC, Intune and secrets management |
+| [Monitoring & Resilience](#4-monitoring-backup--operational-resilience) | Telemetry, alerting, backup and disaster recovery |
+
+### Integrated enterprise Azure HLD
+
+```mermaid
+flowchart TD
+    DEV["Engineers / Git Repositories"] --> CICD["Azure DevOps / GitHub Actions"]
+    CICD --> IAC["Terraform Modules"]
+    IAC --> GOV["Management Groups / Subscriptions"]
+    ID["Microsoft Entra ID"] --> GOV
+    GOV --> HUB["Connectivity Subscription - Hub VNet"]
+    GOV --> SPOKE["Application Subscriptions - Spoke VNets"]
+    HUB <-->|VNet peering| SPOKE
+    HUB --> FW["Azure Firewall / Bastion"]
+    SPOKE --> APP["Workload Subnets / NSGs / VMs"]
+    APP --> KV["Key Vault via Managed Identity"]
+    APP --> MON["Azure Monitor / Log Analytics"]
+    APP --> DR["Backup / Site Recovery"]
+    CICD --> STATE["Azure Storage - Terraform State"]
+    classDef cloud fill:#0F2942,stroke:#00D2FF,color:#FFFFFF
+    classDef security fill:#35265C,stroke:#A78BFA,color:#FFFFFF
+    class DEV,CICD,IAC,GOV,HUB,SPOKE,APP,MON,DR cloud
+    class ID,FW,KV,STATE security
+```
+
+**Learning resources**
+
+- [Cloudsucess — YouTube channel](https://www.youtube.com/@Cloudsucess) — suggested tutorial resource for further study; video-specific designs are not yet attributed or reproduced here.
+- [Microsoft Azure Architecture Center](https://learn.microsoft.com/azure/architecture/) — additional reference for established cloud architecture patterns.
+- [HashiCorp — Build an Azure landing zone with Terraform](https://developer.hashicorp.com/validated-patterns/terraform/build-azure-lz-with-terraform) — supplementary IaC design guidance.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:0A1120&height=3" width="100%" alt="" />
 
