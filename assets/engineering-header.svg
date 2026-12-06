@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" role="img" aria-labelledby="title desc">
+  <title id="title">Amritpal Singh — Azure Cloud and DevOps Engineering</title>
+  <desc id="desc">Graphite engineering portfolio header with mint and amber circuit-inspired geometry.</desc>
+  <rect width="1000" height="230" rx="12" fill="#152629"/>
+  <rect x="0" y="0" width="9" height="230" fill="#5ED5C8"/>
+  <g opacity=".25" stroke="#719B99" fill="none">
+    <path d="M680 0V230 M740 0V230 M800 0V230 M860 0V230 M920 0V230 M980 0V230 M650 40H1000 M650 100H1000 M650 160H1000 M650 220H1000"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="37" y="37" fill="#5ED5C8" font-size="13" font-weight="bold" letter-spacing="3">ENGINEERING PORTFOLIO / CLOUD PLATFORM</text>
+    <text x="34" y="100" fill="#F4F7F5" font-size="48" font-weight="bold">Amritpal Singh</text>
+    <text x="37" y="139" fill="#CFDEDB" font-size="21">Azure Cloud &amp; DevOps Engineer</text>
+    <path d="M37 157H603" stroke="#466663" stroke-width="1"/>
+    <text x="37" y="187" fill="#C8D9D6" font-size="15" letter-spacing=".7">ARCHITECTURE  /  AUTOMATION  /  SECURITY  /  RESILIENCE</text>
+  </g>
+  <g stroke="#5ED5C8" stroke-width="2" fill="none">
+    <path d="M694 115H747V63H801 M747 115H801 M747 115V167H801 M843 63H881V115H918 M843 115H918 M843 167H881V115"/>
+    <rect x="661" y="99" width="33" height="33" rx="5" fill="#173B3F"/>
+    <rect x="801" y="48" width="42" height="30" rx="5" fill="#173B3F"/>
+    <rect x="801" y="100" width="42" height="30" rx="5" fill="#173B3F"/>
+    <rect x="801" y="152" width="42" height="30" rx="5" fill="#173B3F"/>
+  </g>
+  <rect x="918" y="99" width="39" height="33" rx="5" fill="#503A25" stroke="#E8B36A" stroke-width="2"/>
+  <circle cx="747" cy="115" r="4" fill="#E8B36A"/>
+  <g fill="#5ED5C8" font-family="monospace" font-size="11" text-anchor="middle">
+    <text x="822" y="67">IaC</text><text x="822" y="119">CI</text><text x="822" y="171">SEC</text>
+    <text x="677" y="119">Git</text>
+    <text x="937" y="119" fill="#E8B36A">OPS</text>
+  </g>
+</svg>
